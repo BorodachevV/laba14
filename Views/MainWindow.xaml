@@ -1,0 +1,21 @@
+﻿<Window x:Class="laba9.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Телефонная книга" Height="450" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <DockPanel>
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Background="LightGray">
+            <Button Content="Контакты"
+                    Command="{Binding ShowContactsCommand}"
+                    Margin="5" Padding="10,2"/>
+            <Button Content="О программе"
+                    Command="{Binding ShowAboutCommand}"
+                    Margin="5" Padding="10,2"/>
+        </StackPanel>
+
+        <ContentControl Content="{Binding NavigationService.CurrentViewModel}" />
+    </DockPanel>
+</Window>
